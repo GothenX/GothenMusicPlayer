@@ -104,3 +104,4 @@ Gothen's Music Player —— 版权声明与许可说明
 - 项目主页 / 问题反馈：https://github.com/GothenX/gothens-music-player
 - 需要以其他方式使用本项目的专有部分（例如闭源整合、商用分发），请先在上述仓库
   提出联系请求，取得书面授权后再使用。
+- 若有其他问题，请于qq群中或加本人qq说明。
