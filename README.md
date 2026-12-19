@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/MC-1.20.1%20/%2026.1.2-555555?style=flat-square" alt="支持版本">
   <img src="https://img.shields.io/badge/loader-Forge%20·%20NeoForge-555555?style=flat-square" alt="加载器">
   <img src="https://img.shields.io/badge/license-proprietary-555555?style=flat-square" alt="许可">
+  <a href="docs/CHANGELOG-0.3.0.md"><img src="https://img.shields.io/badge/更新日志-0.3.0-FF5C8A?style=flat-square" alt="更新日志"></a>
   <a href="https://qun.qq.com/universal-share/share?ac=1&authKey=YNT5GIPT0ZG%2BORDtK%2Bq6BPI%2BfGzQGLVbRO6QCHkCAskOtKD6v%2F0OFEubrNB8ZjM%2F&busi_data=eyJncm91cENvZGUiOiIxMTQwODI3MzY3IiwidG9rZW4iOiJlNkdZTE9vOG91QnFjbGw3TU50djNqdGtSYU5YRzBxNkEvNzQrM1pjcmpGdlVUSkhTb3NKazVDZnM3bkN4SlUvIiwidWluIjoiMzUyMzg1MDg0MyJ9&data=NYZzwb-nin309Xn1wZ_2AifUOr6YhdvRyhUw3C00sY3GVOotL97YsXO-Fe3bn3StIgQgci7nckjh1O45frWBEw&svctype=4&tempid=h5_group_info"><img src="https://img.shields.io/badge/QQ群-1140827367-12B7F5?style=flat-square" alt="QQ 群"></a>
 </p>
 
@@ -185,7 +186,7 @@ A：换源要歌名、歌手、时长三项都对得上才会换，逻辑为宁�
 
 - 本模组部分代码以及UI设计基于 Sorihiko 的 **DangoMusic** ，原作者署名与上游许可文本予以保留。
 - 自 `0.2.6` 版本起，GMP 本体以**闭源方式**发布：仅以编译后的 jar 形式分发，源代码不在公开仓库提供。Gothen 自有的修改、新增功能、界面实现、文案与美术资源属于专有内容，未经书面授权不得复制、移植或用于其他项目。
-- 内嵌第三方组件（Ambient Camera、Inter 字体、ZXing、JOrbis / Jogg、JLayer、Kotlin 标准库等）各自保留原有许可，随包分发；完整说明见 [GMP-版权声明.txt](GMP-版权声明.txt)。
+- 内嵌第三方组件（Ambient Camera、Inter 字体、ZXing、JOrbis / Jogg、JLayer、Kotlin 标准库等）各自保留原有许可，随包分发；完整说明见 [GMP-版权声明.txt](GMP-版权声明.txt)，本版本更新日志见 [CHANGELOG-0.3.0.md](docs/CHANGELOG-0.3.0.md)。
 - Minecraft 客户端 / 服务端及其资源版权归 Mojang Studios / Microsoft；网易云、QQ 音乐、酷狗等平台接口、曲库、封面与歌词版权归各平台与权利人；用户自行放入的音频文件版权归用户或原权利人。
 - 本模组只是播放器客户端，本身不包含任何歌曲、封面或歌词文件，也不提供绕过付费 / 版权保护的功能。使用第三方平台接口时请遵守对应平台服务条款与当地法律，账号与合规风险由使用者自行承担。
 
