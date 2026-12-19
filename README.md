@@ -18,7 +18,7 @@
 > [!NOTE]
 > **QQ 交流群：`1140827367`** —— 反馈 Bug、音源建议、版本更新提醒都在群里。
 >
-> 当前版本：`0.3.0` · 作者：Gothen · 主页 / 反馈：<https://github.com/GothenX/gothens-music-player>
+> 当前版本：`0.3.0` · 作者：Gothen · 主页 / 反馈：<https://github.com/GothenX/GothenMusicPlayer>
 
 ## 功能一览
 
@@ -57,7 +57,7 @@ GothenMusicPlayer 是一个**客户端**模组：在游戏里打开一个磨砂�
 
 ## 安装
 
-在 [Releases](https://github.com/GothenX/gothens-music-player/releases) 下载对应版本的 jar，放进 `.minecraft/mods`，进游戏按 **`G`** 打开播放器（0.3.0以前的旧版本默认是 `M`；）。
+在 [Releases](https://github.com/GothenX/GothenMusicPlayer/releases) 下载对应版本的 jar，放进 `.minecraft/mods`，进游戏按 **`G`** 打开播放器（0.3.0以前的旧版本默认是 `M`；）。
 
 | 已支持游戏版本 | 加载器  |
 |---|---|---|
@@ -72,7 +72,7 @@ GothenMusicPlayer 是一个**客户端**模组：在游戏里打开一个磨砂�
 
 | 插件 | 作用 | 要求 |
 |---|---|---|
-| `GothenMusic-Moresource-1.0.0.jar` | B 站音源 + YouTube Music 音源 + B 站自动换源 | 本体 ≥ `0.3.0` |
+| `GothenMusicPlayer-Moresource-1.0.0.jar` | B 站音源 + YouTube Music 音源 + B 站自动换源 | 本体 ≥ `0.3.0` |
 
 插件可以叠加安装，音源菜单里会按顺序列出所有已注册的音源。
 

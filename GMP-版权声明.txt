@@ -3,7 +3,7 @@ Gothen's Music Player —— 版权声明与许可说明
 
 项目：Gothen's Music Player（模组 id：gmp）
 当前版本：0.3.0
-作者 / 维护者：Gothen（https://github.com/GothenX/gothens-music-player）
+作者 / 维护者：Gothen（https://github.com/GothenX/GothenMusicPlayer）
 
 ================================================================
 一、归属与发布方式
@@ -101,7 +101,6 @@ Gothen's Music Player —— 版权声明与许可说明
 七、联系与授权
 ================================================================
 
-- 项目主页 / 问题反馈：https://github.com/GothenX/gothens-music-player
+- 项目主页 / 问题反馈：https://github.com/GothenX/GothenMusicPlayer
 - 需要以其他方式使用本项目的专有部分（例如闭源整合、商用分发），请先在上述仓库
   提出联系请求，取得书面授权后再使用。
-- 若有其他问题，请于qq群中或加本人qq说明。
